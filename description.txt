@@ -1,0 +1,3 @@
+Makes Summoner Tags (Whip attack/Minion-summoning staff Right-Click) applicable to neutral/passive NPCs, allowing minions and sentries to attack them.
+
+This includes but is not limited to: Target Dummies, Critters (provided the Summoner doesn't hold an active Guide to Critter Companionship/Peaceful Coexistence), Mysterious Tablet's posse and Voodoo Doll victims (provided the Summoner equipped said doll beforehand).

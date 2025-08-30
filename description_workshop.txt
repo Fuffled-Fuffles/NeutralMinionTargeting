@@ -1,0 +1,34 @@
+[h2]Description[/h2]
+By default, Summoners can't target certain NPCs, think Training Dummies, Critters, Mysterious Tablet Devotees and likely other examples I can't think of at this moment.
+This mod offers a solution for that by making Summoner Tags [i](Whip attack/Minion-summoning staff Right-Click)[/i] applicable to them. That way there aren't any happy little accidents summoning bosses unprovoked by just making minions or sentries able to target them by default.
+Also [b]comes with[/b] Guide/Clothier Voodoo Doll and [b]Mod compatibility[/b].
+
+[h2]Issues[/h2]
+[b]Please report any crashes that happen when you try to enable this mod with other mods, otherwise only report bugs caused by any Vanilla features![/b]
+Mod minions/sentries not attacking tagged targets likely means they have been setup wrong and I have no capability to fix that. Report it to the minion's/sentry's mod's author and if they need help send them here.
+
+[h1]For Modders[/h1]
+
+[h2]Minion/Sentry issues[/h2]
+If your minions/sentries are copies of vanilla minions or are using vanilla systems (which you are likely already doing) you should be fine, here's a checklist of what should be done
+[list]
+	[*]Your summon should set [i]Projectile.minion[/i] or [i]Projectile.sentry[/i] to [i]true[/i] based on what it is
+	[*]If it shoots anything remember to register it in [i]ProjectileID.Sets.MinionShot[/i] and [i]ProjectileID.Sets.SentryShot[/i] accordingly.
+	[*]Use [i]Projectile.Minion_FindTargetInRange[/i] or at least[i] NPC.CanBeChasedBy[/i] when checking for targets, remember to pass your projectile into the attacker arg when calling [i]NPC.CanBeChasedBy[/i]
+[/list]
+
+Alternatively you can always use [i]Mod.Call[/i] to fetch the logic used, the [b]mod's internal ID[/b] is '[b]NeutralMinionTargeting[/b]' and has [b]2 callables[/b].
+[h3]bool CanBeChasedByMinion(NPC victim, Projectile attacker, bool ignoreDontTakeDamage = false)[/h3]
+returns whether the minion/sentry can attack the NPC despite its vanilla rules saying otherwise
+[h3]bool IsValidOwnerMinionTarget(NPC victim, object attacker = null, bool ignoreDontTakeDamage = false)[/h3]
+returns whether the victim is valid for tagging despite vanilla rules saying otherwise. For player sensitive things, attacker should be either the Player or Minion/Sentry itself. Will still return true if the victim is not a [i]NPCID.Sets.ProjectileNPC[/i], [i]NPCID.Sets.CountsAsCritter[/i] and [i]NPC.friendly[/i], as well as [i]NPC.dontTakeDamage[/i] (unless ignored).
+
+[h2]Designing custom ways for hitting certain NPCs[/h2]
+You should be fine as long as you implement it into any of the following methods; [i]ModPlayer.CanHitNPCWithProj[/i], [i]GlobalProjectile.CanHitNPC[/i], [i]ModProjectile.CanHitNPC[/i], [i]GlobalNPC.CanBeHitByProjectile[/i], [i]ModNPC.CanBeHitByProjectile[/i].
+Due to some limitations on my part, the [b]passed [i]Projectile[/i][/b] to each of these methods is [b]not the actual minion, but a dummy [/b]with the following settings instead:
+[list]
+	[*][i]Projectile.type = ProjectileID.None[/i]
+	[*][i]Projectile.minion = true[/i]
+	[*][i]Projectile.sentry = true[/i]
+	[*][i]Projectile.owner = <owner's whoAmI>[/i]
+[/list]

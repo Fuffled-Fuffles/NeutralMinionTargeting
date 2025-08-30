@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "mgi0YUcEstI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\NeutralMinionTargeting.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MEDION\\.nuget\\packages\\tmodloader.codeassist\\0.1.5\\tmodloader.codeassist.0.1.5.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,4 @@
+displayName = Summoner taggable neutral/passive NPCs
+author = Fuffles
+buildIgnore = *.csproj, obj\*, bin\*, .vs\*
+version = 1.0

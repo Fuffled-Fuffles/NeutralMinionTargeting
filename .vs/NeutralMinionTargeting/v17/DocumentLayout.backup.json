@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|c:\\users\\medion\\documents\\my games\\terraria\\tmodloader\\modsources\\neutralminiontargeting\\modmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|solutionrelative:modmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|c:\\users\\medion\\documents\\my games\\terraria\\tmodloader\\modsources\\neutralminiontargeting\\build.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|solutionrelative:build.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|c:\\users\\medion\\documents\\my games\\terraria\\tmodloader\\modsources\\neutralminiontargeting\\description.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6F82BDA3-228E-4EB7-B04F-3EA544029680}|NeutralMinionTargeting.csproj|solutionrelative:description.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "build.txt",
+              "DocumentMoniker": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\build.txt",
+              "RelativeDocumentMoniker": "build.txt",
+              "ToolTip": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\build.txt",
+              "RelativeToolTip": "build.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-10-22T14:21:16.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "description.txt",
+              "DocumentMoniker": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\description.txt",
+              "RelativeDocumentMoniker": "description.txt",
+              "ToolTip": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\description.txt",
+              "RelativeToolTip": "description.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-10-22T14:21:14.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModMain.cs",
+              "DocumentMoniker": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\ModMain.cs",
+              "RelativeDocumentMoniker": "ModMain.cs",
+              "ToolTip": "C:\\Users\\MEDION\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\NeutralMinionTargeting\\ModMain.cs",
+              "RelativeToolTip": "ModMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-22T14:15:12.863Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
